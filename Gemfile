@@ -40,6 +40,7 @@ group :development, :test do
   gem "debug", platforms: %i[ mri windows ]
   gem 'rswag-specs'
   gem 'factory_bot_rails'
+  gem 'shoulda-matchers'
 end
 
 group :development do

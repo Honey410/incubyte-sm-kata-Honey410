@@ -19,9 +19,9 @@ class SalaryCalculator
   def calculate_deduction(gross)
     case @employee.country.downcase
     when 'united states'
-      gross * 0.10
-    when 'india'
       gross * 0.12
+    when 'india'
+      gross * 0.10
     else
       0
     end

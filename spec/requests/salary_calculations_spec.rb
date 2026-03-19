@@ -9,6 +9,6 @@ RSpec.describe "Salary Calculation", type: :request do
     json = JSON.parse(response.body)
 
     expect(json["deduction"]).to eq(100.0)
-    expect(json["net"]).to eq(900.0)
+    expect(json["net_salary"]).to eq(900.0)
   end
 end

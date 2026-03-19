@@ -7,13 +7,15 @@ Things you may want to cover:
 
 * Ruby version : 3.2.0
 * Rails version : 7.1.6
+* Database : PostgreSQL
 
 ## Setup Instructions 
 
-bundle install
-rails db:create db:migrate
-rspec
-rails server
+* bundle install
+* rails db:create
+* db:migrate
+* rspec
+* rails server
 
 ## API Endpoints
 
@@ -54,6 +56,9 @@ GET /salary_metrics/job_title?job_title=Developer
   * Edge cases
   * Code structure for maintainability
 
+### Running the Test Suite
+  * RAILS_ENV=test bundle exec rspec
+
 ## Swagger Documentation
 
   * To regenerate API documentation:
@@ -61,5 +66,5 @@ GET /salary_metrics/job_title?job_title=Developer
   * bash
     * RAILS_ENV=test rails rswag
   * Swagger UI available at:
-  
-  * http://localhost:3000/api-docs
+### API Documentation
+  * Start the server and visit: `http://localhost:3000/api-docs`
